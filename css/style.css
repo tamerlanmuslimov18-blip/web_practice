@@ -1,0 +1,219 @@
+.fnt-color {
+    font-family: "Montserrat", sans-serif;
+}
+
+.position-data {
+    padding: 20px 40px;
+    margin: 0;
+    height: 150px;
+    box-sizing: border-box;
+    background-color: #052A6E;
+}
+
+font-size {
+    font-size: 35pt;
+}
+
+.header-title {
+    color: #ffff;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header-nav a {
+    text-decoration: none;
+    color: #ffff;
+}
+
+#hero {
+    padding: 80px 50px;
+    background-color: #f8fafc;
+    display: flex;
+    flex-direction: column;
+    align-items: center; 
+    text-align: center; 
+}
+
+.hero-content {
+    max-width: 1000px;
+}
+
+#hero h1 {
+    font-size: 42px;
+    font-weight: 900;
+    color: #1e293b;
+    margin-top: 0;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+#hero p {
+    font-size: 18px;
+    color: #475569;
+    line-height: 1.6;
+    margin: 0;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    padding: 30px 20px;
+}
+
+.card {
+    background-color: #ffff;
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.5rem 1rem;
+    background: #4577D4;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.section h2 {
+    padding-left: 20px
+}
+
+/* Оболочка, которая делает отступы слева и справа от таблицы */
+.table-container {
+    margin-left: 50px;
+    margin-right: 50px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Сама таблица */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    table-layout: fixed;
+    /* Делает все колонки дней недели одинаковой ширины */
+    border-style: hidden;
+}
+
+
+th {
+    background-color: #6B90D4;
+    color: black;
+    font-weight: bold;
+    padding: 15px;
+}
+
+
+td {
+    border: 1px solid lightgray;
+    padding: 15px;
+    text-align: center;
+}
+
+td span {
+    font-size: 11px;
+    color: gray;
+}
+
+.time-cell {
+    font-weight: bold;
+    width: 130px;
+    background-color: #f5f5f5;
+}
+
+
+.day-off {
+    color: gray;
+    background-color: #f5f5f5;
+}
+
+.header-logo {
+    height: 100px;
+    width: auto;
+}
+/* ===== Форма записи ===== */
+
+/* Секция формы */
+#signup {
+  padding: 20px;
+}
+
+/* Заголовок */
+#signup h2 {
+  text-align: center;
+}
+
+/* Форма */
+#signup form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Каждый блок с полем */
+.form-group {
+  margin-bottom: 15px;
+}
+
+/* Подпись */
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Поля */
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+/* Кнопка */
+#signup button {
+  width: 100%;
+  padding: 12px;
+  background-color: #1a73e8;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+.footer{
+    background-color:#dbdf13;
+    color: rgb(42, 93, 213);
+    display: flex;
+}
+.footer-left {
+    padding-left : 2rem;
+    padding-right: 21rem;
+}
+.footer-centr {
+    
+}
