@@ -4,8 +4,8 @@
 
 body {
   margin: 0;
-  background: "#f5f7fb";
-  color: "#1f2937";
+  background: #f5f7fb;
+  color: #1f2937;
   font-family: Arial, sans-serif;
 }
 
@@ -29,7 +29,7 @@ header .brand {
 }
 
 .hero {
-  background: "#ffffff";
+  background: #ffffff;
   border-radius: 18px;
   padding: 32px;
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.06);
@@ -43,7 +43,7 @@ header .brand {
 }
 
 .card {
-  background: "#ffffff";
+  background: #ffffff;
   border: 1px solid #e5e7eb;
   border-radius: 14;
   padding: 18px;
@@ -56,7 +56,7 @@ header .brand {
 .table {
   width: 100%;
   border-collapse: collapse;
-  background: "#ffffff";
+  background: #ffffff;
   margin-top: 18px;
 }
 .table th,
@@ -79,7 +79,7 @@ header .brand {
 }
 .btn {
   display: inline-block;
-  background: "#315efb";
+  background: #315efb;
   color: white;
   padding: 10px 16px;
   border-radius: 10px;
@@ -88,7 +88,7 @@ header .brand {
 
 .pill {
   background: #e9efff;
-  color: "#315efb";
+  color: #315efb;
   border-radius: 999px;
   padding: 5px 9px;
   font-size: 13px;
