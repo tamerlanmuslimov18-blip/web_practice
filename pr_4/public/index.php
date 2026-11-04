@@ -9,6 +9,7 @@ $age = 19;
 <head>
     <meta charset="UTF-8">
     <title>Мой первый PHP</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Привет, мир!</h1>
