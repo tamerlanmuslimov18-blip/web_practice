@@ -10,12 +10,12 @@
     <header>
         <h2>Менеджер заметок (Практика 6)</h2>
         <div>
-            Пользователь в сессии: <strong><?= htmlspecialchars($displayName, ENT_QUOTES, 'UTF-8') ?></strong>
+            Пользователь в сессии: <strong><?= $displayName ?></strong>
         </div>
     </header>
 
     <div class="card">
-        <h3>Список записей из JSON</h3>
+        <h3>Список записей</h3>
         
         <?php if (empty($notes)): ?>
             <p>Список записей пуст или файл поврежден.</p>
