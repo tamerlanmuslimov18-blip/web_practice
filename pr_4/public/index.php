@@ -1,36 +1,6 @@
 <?php
-
 $name = "Тимофей";
 $age = 19;
-
-$username = '';
-$department = '';
-$experience = '';
-$email = '';
-$errors = [];
-$success = false;
-
-if ($_SERVER['REQUEST_METHOD'] === 'POST') {
-    $username = trim($_POST['username'] ?? '');
-    $department = trim($_POST['department'] ?? '');
-    $experience = $_POST['experience'] ?? '';
-    $email = trim($_POST['email'] ?? '');
-    if ($username === '') {
-        $errors['username'] = 'Введите ваше имя!';
-    }
-    if ($department === '') {
-        $errors['department'] = 'Введите ваш отдел!';
-    }
-    if ($experience === '' or (int)$experience < 0) {
-        $errors['experience'] = 'Опыт должен быть числом больше и больше или равен 0!';
-    }
-    if ($email === '' or !str_contains($email, '@')) {
-        $errors['email'] = 'Введите корректный email!';
-    }
-    if (empty($errors)) {
-        $success = true;
-    }
-}
 ?>
 
 <!DOCTYPE html>
@@ -50,43 +20,42 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <h2>Форма обратной связи</h2>
 
 <?php
-if (!empty($success)) {
-    echo "<p style='color: green;'>Данные приняты</p>";
-}
+$username = $_POST['username'] ?? '';
+$department = $_POST['department'] ?? '';
+$experience = $_POST['experience'] ?? '';
+$email = $_POST['email'] ?? '';
 ?>
 
 <form action="" method="POST">
     <div>
-        <input type="text" name="username" placeholder="Введите ваше имя">
-        <?php 
-        if (isset($errors['username'])) {
-            echo '<span style="color: red; font-size: 12px;">' . $errors['username'] . '</span>';
-        }
-        ?>
+        <input type="text" name="username" placeholder="Введите ваше имя" value="<?= htmlspecialchars($username, ENT_QUOTES) ?>">
     </div>
+    <br>
     <div>
-        <input type="text" name="department" placeholder="Введите ваш отдел">
-        <?php 
-        if (isset($errors['department'])) {
-            echo '<span style="color: red; font-size: 12px;">' . $errors['department'] . '</span>';
-        }
-        ?>
+        <input type="text" name="department" placeholder="Введите ваш отдел" value="<?= htmlspecialchars($department, ENT_QUOTES) ?>">
     </div>
+    <br>
     <div>
-        <input type="number" name="experience" placeholder="Введите ваш опыт">
-        <?php 
-        if (isset($errors['experience'])) {
-            echo '<span style="color: red; font-size: 12px;">' . $errors['experience'] . '</span>';
-        }
-        ?>
+        <input type="number" name="experience" placeholder="Введите ваш опыт" value="<?= htmlspecialchars($experience, ENT_QUOTES) ?>">
     </div>
+    <br>
     <div>
-        <input type="email" name="email" placeholder="Введите ваш email">
-        <?php 
-        if (isset($errors['email'])) {
-            echo '<span style="color: red; font-size: 12px;">' . $errors['email'] . '</span>';
-        }
-        ?>
+        <input type="email" name="email" placeholder="Введите ваш email" value="<?= htmlspecialchars($email, ENT_QUOTES) ?>">
     </div>
+    <br>
     <button type="submit">Отправить</button>
 </form>
+
+<?php
+
+if ($_SERVER['REQUEST_METHOD'] === 'POST') {
+    $userText = trim($_POST['username']);
+    $userExperience = $_POST['experience'];
+
+    if ($userText !== '' && $userExperience >= 0) {
+        echo "<p style='color: green;'>Привет, $userText! Я получил твои данные и твой опыт $userExperience.</p>";
+    } else {
+        echo "<p style='color: red;'>Ты ничего не ввел или у тебя отрицательный опыт!</p>";
+    }
+}
+?>
