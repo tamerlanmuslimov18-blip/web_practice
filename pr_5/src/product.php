@@ -5,6 +5,7 @@ class Product {
         private string $name,
         private float $price,
         private int $category_id,
+        private bool $active,
 ) {}
     public function getId(): int {
         return $this->id;
@@ -17,5 +18,8 @@ class Product {
     }
     public function getCategoryId(): int {
         return $this->category_id;
+    }
+    public function getActive(): bool {
+        return $this->active;
     }
 }

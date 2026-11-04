@@ -5,21 +5,23 @@ require_once __DIR__ .'/Category.php';
 class CatalogService {
     public function getProducts(string $jsonPath): array {
         $products = [];
-        $categories=[];
 
         // Читаем JSON-файл
         if (file_exists($jsonPath)) {
             $jsonData = file_get_contents($jsonPath);
             $data = json_decode($jsonData, true);
-
-            // Превращаем каждый элемент массива в объект Product
+            
             foreach ($data as $item) {
-                
+                $isActive=$item["active"] ?? true;
+                if($isActive === false){
+                    continue;
+                }
                 $products[] = new Product(
                     $item['id'] ?? 0,
                     $item['name'] ?? 'Без названия',
                     $item['price'] ?? 0.0,
                     $item['category_id'] ?? 0,
+                    $isActive
                 );
             }
         }
