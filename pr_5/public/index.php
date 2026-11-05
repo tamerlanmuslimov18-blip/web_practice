@@ -19,12 +19,7 @@ foreach ($categories as $cat) {
 <head>
     <meta charset="UTF-8">
     <title>Каталог товаров</title>
-    <style>
-        body { font-family: sans-serif; margin: 40px; background: #f4f7f6; }
-        table { width: 100%; border-collapse: collapse; background: white; }
-        th, td { padding: 10px; border: 1px solid #ddd; text-align: left; }
-        th { background: #333; color: white; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
     <h1>Каталог из Dataset</h1>
