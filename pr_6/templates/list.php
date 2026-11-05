@@ -19,6 +19,7 @@
         
         <?php if (empty($notes)): ?>
             <p>Список записей пуст или файл поврежден.</p>
+            <p style="color: red;"><?= htmlspecialchars($errorMessage, ENT_QUOTES, 'UTF-8') ?></p>
         <?php else: ?>
             <table>
                 <tr>
