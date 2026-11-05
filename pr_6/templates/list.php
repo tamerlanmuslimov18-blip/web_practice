@@ -29,8 +29,8 @@
                 <?php foreach ($notes as $note): ?>
                     
                     <tr>
-                        <td><?= $note->getId() ?></td>
-                        <td><?= $note->getTitle() ?></td>
+                        <td><?= htmlspecialchars($note->getId(), ENT_QUOTES, 'UTF-8') ?></td>
+                        <td><?= htmlspecialchars($note->getTitle(), ENT_QUOTES, 'UTF-8') ?></td>
                         <td>
                             <?php if ($note->getDone()): ?>
                                 Выполнено
